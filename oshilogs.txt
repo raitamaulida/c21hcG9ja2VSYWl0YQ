@@ -12,35 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Raita =====
-[1]Raita       |09:16:30 | 18-12-2026| login OK @mraitaa | score=4640 rank=1025
-[1]Raita       |09:16:30 | 18-12-2026| serverTime=2026-12-18T09:16:30.000Z local=2026-12-18T09:16:30.501Z
+[1]Raita       |08:57:54 | 19-12-2026| login OK @mraitaa | score=4660 rank=1016
+[1]Raita       |08:57:54 | 19-12-2026| serverTime=2026-12-19T08:57:54.000Z local=2026-12-19T08:57:54.617Z
 --> [1]Raita menjalankan: Claim Daily
-[1]Raita       |09:16:33 | 18-12-2026| daily: OK +10 poin score=4650
---> [1]Raita menjalankan: Auto All Tasks (1 pending)
-[1]Raita       |09:16:34 | 18-12-2026| [1/1] fc08983b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"fc08983b-d54a-401f-badd-f6d577c6f32f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213375183920842 | proof=https://x.com/mraitaa/status/2133853536835332296
-[1]Raita       |09:16:34 | 18-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Raita       |09:16:35 | 18-12-2026| [1/1] fc08983b (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"fc08983b-d54a-401f-badd-f6d577c6f32f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2133751839208423 | proof=https://x.com/mraitaa/status/2133853428521888505
+[1]Raita       |08:57:55 | 19-12-2026| daily: OK +10 poin score=4670
+--> [1]Raita menjalankan: Auto All Tasks (2 pending)
+[1]Raita       |08:57:56 | 19-12-2026| [1/2] a5bbbe5e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a5bbbe5e-068f-47fb-8808-98428907c264","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213395778573399 | proof=https://x.com/mraitaa/status/2134211002453832914
+[1]Raita       |08:57:56 | 19-12-2026| delay 10s...
+[1]Raita       |08:58:08 | 19-12-2026| [2/2] bba54d0e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a5bbbe5e-068f-47fb-8808-98428907c264","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213395778573399 | proof=https://x.com/mraitaa/status/2134211119821214427
+[1]Raita       |08:58:08 | 19-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Raita       |08:58:09 | 19-12-2026| [1/1] a5bbbe5e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"a5bbbe5e-068f-47fb-8808-98428907c264","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2133957785733992 | proof=https://x.com/mraitaa/status/2134211254991695972
 --> [1]Raita menjalankan: Watch Anime
-[1]Raita       |09:16:35 | 18-12-2026| watch: semua video sudah completed
+[1]Raita       |08:58:09 | 19-12-2026| watch: semua video sudah completed
 --> [1]Raita menjalankan: Read Article
-[1]Raita       |09:16:37 | 18-12-2026| news: 38/38 artikel selesai dibaca
-[1]Raita       |09:16:37 | 18-12-2026| mint eligibility: {"userId":"1886839087262523394","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@mraitaa","status":"submitted","revision":"d81cea93-7df6-4d3b-b00d-bcaf2d2ca5c3",
-[1]Raita       |09:16:37 | 18-12-2026| news: semua artikel sudah dibaca
+[1]Raita       |08:58:10 | 19-12-2026| news: 38/38 artikel selesai dibaca
+[1]Raita       |08:58:11 | 19-12-2026| mint eligibility: {"userId":"1886839087262523394","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@mraitaa","status":"submitted","revision":"d81cea93-7df6-4d3b-b00d-bcaf2d2ca5c3",
+[1]Raita       |08:58:11 | 19-12-2026| news: semua artikel sudah dibaca
 --> [1]Raita menjalankan: Quiz Anime
 --> [1]Raita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Raita       |09:16:39 | 18-12-2026| music: kedua misi sudah tercapai, stop
-[1]Raita       |09:16:39 | 18-12-2026| mission music-listens-10: sudah diklaim
-[1]Raita       |09:16:39 | 18-12-2026| mission music-minutes-30: sudah diklaim
-[1]Raita       |09:16:39 | 18-12-2026| mission anime-completed-3: sudah diklaim
+[1]Raita       |08:58:12 | 19-12-2026| music: kedua misi sudah tercapai, stop
+[1]Raita       |08:58:12 | 19-12-2026| mission music-listens-10: sudah diklaim
+[1]Raita       |08:58:12 | 19-12-2026| mission music-minutes-30: sudah diklaim
+[1]Raita       |08:58:12 | 19-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Raita menjalankan: Claim Missions
-[1]Raita       |09:16:39 | 18-12-2026| mission music-listens-10: sudah diklaim
-[1]Raita       |09:16:39 | 18-12-2026| mission music-minutes-30: sudah diklaim
-[1]Raita       |09:16:39 | 18-12-2026| mission anime-completed-3: sudah diklaim
+[1]Raita       |08:58:12 | 19-12-2026| mission music-listens-10: sudah diklaim
+[1]Raita       |08:58:12 | 19-12-2026| mission music-minutes-30: sudah diklaim
+[1]Raita       |08:58:12 | 19-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Raita menjalankan: Check Eligibility
 
 --- eligibility [1]Raita ---
-  @mraitaa | score=4640 rank=1025
-  tasks    [#############-------] 2/3
+  @mraitaa | score=4660 rank=1016
+  tasks    [##########----------] 2/4
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -51,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Raita menjalankan: Read Manga
-[1]Raita       |09:16:41 | 18-12-2026| manga: 0/13 chapter belum completed
+[1]Raita       |08:58:14 | 19-12-2026| manga: 0/13 chapter belum completed
 --> [1]Raita menjalankan: Get Gift
-[1]Raita       |09:16:43 | 18-12-2026| gift: 3/12 belum diterima
-[1]Raita       |09:16:43 | 18-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Raita       |09:16:46 | 18-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Raita       |09:16:48 | 18-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raita       |08:58:15 | 19-12-2026| gift: 3/12 belum diterima
+[1]Raita       |08:58:16 | 19-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raita       |08:58:18 | 19-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Raita       |08:58:21 | 19-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Raita menjalankan: Setup Profile
-[1]Raita       |09:16:51 | 18-12-2026| profile: bio="https://x.com/mraitaa" fav=kagura rewardAt=1791693649
-[1]Raita       |09:16:51 | 18-12-2026| profile: bonus sudah diklaim, skip
+[1]Raita       |08:58:23 | 19-12-2026| profile: bio="https://x.com/mraitaa" fav=kagura rewardAt=1791693649
+[1]Raita       |08:58:23 | 19-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Raita menjalankan: Bind Wallet
-[1]Raita       |09:16:51 | 18-12-2026| wallet: sudah terikat DSGoE1KVcF... (solana)
+[1]Raita       |08:58:23 | 19-12-2026| wallet: sudah terikat DSGoE1KVcF... (solana)
 
 == RINGKASAN ==
-- Raita: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Raita: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
